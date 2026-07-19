@@ -1,1 +1,1 @@
-### Thingking-Machine (oaio).
+### Speculating-Machine (oaio).
